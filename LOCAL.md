@@ -58,3 +58,9 @@ Files that exist only in this fork (upstream never sees them):
   decision, build spec and tickets, the release decision. Moved here from
   `~/.claude/skills/dev-flow` on 2026-10-29. `DESIGN.md` §11 records which
   artifacts haft owns and which the skills own.
+- `skills/in-progress/capture/`: the capture step (`SKILL.md`, `FORM.md`,
+  `LEARNING-FORMAT.md`, `agents/openai.yaml`). Holds one lesson from verified
+  work as a check, a `CODING_STANDARDS.md` condition, or a learning in
+  `docs/learnings/`. In `in-progress/` until one pilot on SDS-Box. The
+  read-back side is one inserted bullet in
+  `skills/engineering/setup-matt-pocock-skills/domain.md`.

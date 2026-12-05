@@ -1,0 +1,3 @@
+interface:
+  display_name: "Capture"
+  short_description: "Hold one lesson as a check, standard, or learning"
